@@ -15,10 +15,10 @@
                     "id": 1,
                     "locales": {
                         "id": {
-                            "description": "Saya seorang Full-Stack Developer dengan pengalaman membangun aplikasi web scalable, sistem ERP, dan solusi enterprise. Saya fokus pada pengembangan frontend dan backend menggunakan teknologi modern seperti React.js, Vue.js, Node.js, Laravel, dan ASP.NET."
+                            "description": "Full-Stack Developer berpengalaman dalam mengembangkan dan merancang aplikasi web scalable, sistem ERP, dan solusi Android. Mahir dalam pengembangan frontend dan backend, debugging, dan troubleshooting untuk memastikan performa optimal. Pemain tim yang proaktif dengan pemikiran pemecah masalah, berkontribusi pada inovasi dan efisiensi dalam pengembangan perangkat lunak."
                         },
                         "en": {
-                            "description": "I'm a Full-Stack Developer with experience building scalable web applications, ERP systems, and enterprise solutions. I specialize in frontend and backend development using modern technologies such as React.js, Vue.js, Node.js, Laravel, and ASP.NET."
+                            "description": "Experienced Full-Stack Developer with expertise in developing and designing scalable web applications, ERP systems, and Android solutions. Proficient in both frontend and backend development, debugging, and troubleshooting, ensuring optimal performance. A proactive team player with a problem-solving mindset, contributing to innovation and efficiency in software development."
                         }
                     }
                 },
@@ -27,10 +27,10 @@
                     "id": 2,
                     "locales": {
                         "id": {
-                            "description": "Saya juga memiliki pengalaman dalam implementasi CI/CD dan deployment workflow menggunakan tools seperti Docker, Kubernetes, Jenkins, serta version control berbasis Git. Saya memiliki minat besar pada clean code, software architecture, dan membangun sistem yang reliable untuk meningkatkan proses bisnis serta pengalaman pengguna."
+                            "description": "Cepat beradaptasi dengan lingkungan dan teknologi baru. Pemain tim yang kuat dengan keterampilan kolaborasi dan pemecahan masalah yang baik. Antusias dengan arsitektur perangkat lunak, clean code, dan best practices. Gemar dalam pembelajaran berkelanjutan dan meningkatkan kompetensi teknis."
                         },
                         "en": {
-                            "description": "I'm also experienced in CI/CD implementation and deployment workflows using tools such as Docker, Kubernetes, Jenkins, and Git-based version control. I'm passionate about clean code, software architecture, and building reliable systems that improve business processes and user experiences."
+                            "description": "Quickly adapts to new environments and technologies. Strong team player with excellent collaboration and problem-solving skills. Enthusiastic about software architecture, clean code, and best practices. Passionate about continuous learning and improving technical competencies."
                         }
                     }
                 }

@@ -3,11 +3,11 @@
     "profilePictureUrl": "images/pictures/avatar.jpg",
     "locales": {
         "id": {
-            "credits": "Terakhir diperbarui <strong>9 Mei 2026</strong>",
+            "credits": "Terakhir diperbarui <strong>17 Desember 2026</strong>",
             "role": "Pengembang Fullstack"
         },
         "en": {
-            "credits": "Last updated <strong>9 May 2026</strong>",
+            "credits": "Last updated <strong>17 December 2026</strong>",
             "role": "Fullstack Developer"
         }
     },
@@ -18,12 +18,42 @@
             "href": null,
             "locales": {
                 "id": {
-                    "value": "123 Main Street, Cupertino, CA 01234",
-                    "valueShort": "Jawa Barat – Indonesia"
+                    "value": "Karawang, West Java, Indonesia",
+                    "valueShort": "Karawang, Jawa Barat"
                 },
                 "en": {
-                    "value": "123 Main Street, Cupertino, CA 01234",
-                    "valueShort": "West Java – Indonesia"
+                    "value": "Karawang, West Java, Indonesia",
+                    "valueShort": "Karawang, West Java"
+                }
+            }
+        },
+        {
+            "id": "phone",
+            "faIcon": "fa-solid fa-phone",
+            "href": "tel:+628996951590",
+            "locales": {
+                "id": {
+                    "value": "+62 8996 951 590",
+                    "valueShort": "+62 8996 951 590"
+                },
+                "en": {
+                    "value": "+62 8996 951 590",
+                    "valueShort": "+62 8996 951 590"
+                }
+            }
+        },
+        {
+            "id": "email",
+            "faIcon": "fa-solid fa-envelope",
+            "href": "mailto:irfan.siswara22@gmail.com",
+            "locales": {
+                "id": {
+                    "value": "irfan.siswara22@gmail.com",
+                    "valueShort": "irfan.siswara22@gmail.com"
+                },
+                "en": {
+                    "value": "irfan.siswara22@gmail.com",
+                    "valueShort": "irfan.siswara22@gmail.com"
                 }
             }
         },
