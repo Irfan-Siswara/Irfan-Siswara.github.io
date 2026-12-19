@@ -7,7 +7,7 @@
             "settings": {
                 "order_items_by": "id",
                 "order_items_sort": "asc",
-                "contact_list_ids": ["address", "email", "phone"],
+                "contact_list_ids": ["address"],
                 "contact_circles_ids": ["github","gitlab", "linkedin", "download_resume"]
             },
             "items": [
