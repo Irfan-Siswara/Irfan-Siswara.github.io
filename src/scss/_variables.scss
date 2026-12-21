@@ -5,7 +5,8 @@ $fa-font-path:"@fortawesome/fontawesome-free/webfonts";
 $min-contrast-ratio: 1.5 !default;
 
 /** Typography **/
-$font-family-base: 'Saira', sans-serif;
+$font-family-base: 'Inter', 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+$font-family-headings: 'Archivo', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
 
 /** Z-Indexes **/
 $z-index-sidebar: 90;
@@ -13,25 +14,25 @@ $z-index-tab-controller: 95;
 $z-index-loader: 99999;
 
 /** Bootstrap Colors **/
-$primary: #7e45dc;
-$dark: #212529;
-$success: #06c203;
-$danger: #d91c1c;
-$light: #fcfcfc;
+$primary: #A68A64;
+$dark: #252525;
+$success: #6B9080;
+$danger: #C97C5D;
+$light: #FFFFFF;
 
 /** Layout Colors **/
-$default-section-background: #f1eff3;
-$loader-background: #1260c4;
-$text-default-color: #140f29;
+$default-section-background: #F8F7F4;
+$loader-background: #A68A64;
+$text-default-color: #252525;
 
 /** Nav Colors **/
-$nav-background: rgb(12 79 145);
-$nav-background-selected: lighten($nav-background, 5%);
-$nav-avatar-border-color: lighten($nav-background, 10%);
-$nav-highlight: lighten($primary, 30%);
-$nav-hover: lighten($primary, 30%);
-$nav-selected: lighten($primary, 20%);
-$nav-contrast: #fcfcfc;
+$nav-background: #252525;
+$nav-background-selected: lighten($nav-background, 8%);
+$nav-avatar-border-color: lighten($nav-background, 15%);
+$nav-highlight: #A68A64;
+$nav-hover: lighten($primary, 10%);
+$nav-selected: $primary;
+$nav-contrast: #FFFFFF;
 $nav-contrast-90: rgba($nav-contrast, 0.9);
 $nav-contrast-80: rgba($nav-contrast, 0.8);
 $nav-contrast-70: rgba($nav-contrast, 0.7);
@@ -43,13 +44,13 @@ $nav-contrast-20: rgba($nav-contrast, 0.2);
 $nav-contrast-10: rgba($nav-contrast, 0.1);
 
 /** Light Shades **/
-$light-1: #f8f9fa;
-$light-2: #e9ecef;
-$light-3: #dee2e6;
-$light-4: #ced4da;
-$light-5: #adb5bd;
-$light-6: #6c757d;
-$light-7: #495057;
+$light-1: #FFFFFF;
+$light-2: #F8F7F4;
+$light-3: #E5E2DC;
+$light-4: #D1CCC2;
+$light-5: #9B9589;
+$light-6: #777777;
+$light-7: #5A5A5A;
 
 $light-shades-palette: (
     $light-1,
@@ -64,7 +65,7 @@ $light-shades-palette: (
 /** Layout Constraints **/
 $navigation-sidebar-breakpoint: "lg";
 $max-content-width: 2500px;
-$default-border-radius: 10px;
+$default-border-radius: 8px;
 
 /** Layout Constraints - Sidebar **/
 $nav-sidebar-width: 320px;
@@ -91,9 +92,9 @@ $article-timeline-border-width: 7px;
 $article-timeline-border-width-md: 6px;
 $article-timeline-border-width-sm: 5px;
 
-$article-timeline-border-color: $light-3;
-$article-timeline-line-color: $light-4;
-$article-timeline-line-width: 3px;
+$article-timeline-border-color: #E5E2DC;
+$article-timeline-line-color: #D1CCC2;
+$article-timeline-line-width: 2px;
 
 /** ArticleThread Parameters **/
 $article-thread-scale-multipliers: (
