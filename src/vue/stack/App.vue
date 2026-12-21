@@ -6,6 +6,7 @@
                     <LocationManager>
                         <ModalManager>
                             <Resume/>
+                            <AIChatbot/>
                         </ModalManager>
                     </LocationManager>
                 </LanguageManager>
@@ -22,6 +23,7 @@ import LocationManager from "/src/vue/stack/LocationManager.vue"
 import ModalManager from "/src/vue/stack/ModalManager.vue"
 import WindowObserver from "/src/vue/stack/WindowObserver.vue"
 import Resume from "/src/vue/stack/Resume.vue"
+import AIChatbot from "/src/vue/components/chatbot/AIChatbot.vue"
 </script>
 
 <style lang="scss" scoped>
