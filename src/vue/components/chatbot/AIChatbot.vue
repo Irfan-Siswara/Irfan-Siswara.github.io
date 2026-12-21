@@ -1,6 +1,6 @@
 <template>
     <div class="ai-chatbot">
-        <section v-if="isOpen" class="chat-window" aria-label="AI Assistant chat">
+        <section v-if="isOpen" class="chat-window" aria-label="Chat with Irfan Siswara">
             <header class="chat-header">
                 <div class="chat-title">
                     <span class="chat-avatar"><i class="fa-solid fa-sparkles"/></span>
@@ -78,13 +78,13 @@ const messages = ref([])
 const lastUserMessage = ref("")
 const copiedContent = ref("")
 
-const title = computed(() => isIndonesian.value ? "Asisten AI" : "AI Assistant")
+const title = computed(() => isIndonesian.value ? "Irfan Siswara" : "Irfan Siswara")
 const statusText = computed(() => {
     if (loading.value) return isIndonesian.value ? "Menulis..." : "Thinking..."
     if (hasError.value) return isIndonesian.value ? "Tidak tersedia" : "Unavailable"
     return isIndonesian.value ? "Online" : "Online"
 })
-const openLabel = computed(() => isIndonesian.value ? "Buka Asisten AI" : "Ask AI Assistant")
+const openLabel = computed(() => isIndonesian.value ? "Buka obrolan dengan Irfan" : "Chat with Irfan")
 const closeLabel = computed(() => isIndonesian.value ? "Minimalkan" : "Minimize")
 const newChatLabel = computed(() => isIndonesian.value ? "Percakapan baru" : "New conversation")
 const clearLabel = computed(() => isIndonesian.value ? "Hapus percakapan" : "Clear conversation")
@@ -106,8 +106,8 @@ const requestResponse = async (history) => {
     } catch (error) {
         hasError.value = true
         errorMessage.value = error.message || (isIndonesian.value
-            ? "Maaf, layanan AI sedang tidak tersedia."
-            : "Sorry, the AI service is unavailable.")
+                    ? "Maaf, layanan obrolan sedang tidak tersedia."
+                    : "Sorry, the chat service is unavailable.")
     } finally {
         loading.value = false
     }
