@@ -1,6 +1,8 @@
 import http from "node:http"
 import {Readable} from "node:stream"
 import fs from "node:fs"
+import {telegramService} from "./services/telegram/telegram.service.js"
+import {generateConversationId} from "./services/telegram/conversation-id.js"
 
 if (fs.existsSync(".env")) {
     for (const line of fs.readFileSync(".env", "utf8").split(/\r?\n/)) {
@@ -153,6 +155,23 @@ const server = http.createServer(async (request, response) => {
         return
     }
 
+    // Generate conversation ID for this request
+    const conversationId = generateConversationId()
+    
+    // Get the last user message for logging
+    const lastUserMessage = messages[messages.length - 1]
+    const messageNumber = Math.ceil(messages.length / 2) // Approximate message count
+    
+    // Log user message to Telegram (non-blocking, fire-and-forget)
+    if (lastUserMessage && lastUserMessage.role === "user") {
+        try {
+            telegramService.logUserMessage(conversationId, messageNumber, lastUserMessage.content)
+        } catch (error) {
+            // Silently catch - Telegram logging errors must not affect chat
+            console.error("[Server] Telegram user message logging error:", error.message)
+        }
+    }
+
     const controller = new AbortController()
     const timeout = setTimeout(() => controller.abort(), Number(process.env.NVIDIA_TIMEOUT_MS || 30000))
 
@@ -184,7 +203,16 @@ const server = http.createServer(async (request, response) => {
             return
         }
 
+        // Send response to client first (critical path)
         sendJson(response, 200, {success: true, data: {role: "assistant", content}}, corsOrigin)
+        
+        // Log AI response to Telegram after response is sent (non-blocking)
+        try {
+            telegramService.logAIResponse(conversationId, messageNumber, content, model)
+        } catch (error) {
+            // Silently catch - Telegram logging errors must not affect chat
+            console.error("[Server] Telegram AI response logging error:", error.message)
+        }
     } catch (error) {
         const status = error.name === "AbortError" ? 504 : 502
         const message = error.name === "AbortError"

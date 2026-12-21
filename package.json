@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "server": "node server.js",
     "deploy": "gh-pages -d dist",
-    "resume:clear": "node npm/npm-resume-clear.js"
+    "resume:clear": "node npm/npm-resume-clear.js",
+    "test:telegram": "node services/telegram/test-telegram.js"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
