@@ -3,7 +3,9 @@
         <section v-if="isOpen" class="chat-window" aria-label="Asisten AI">
             <header class="chat-header">
                 <div class="chat-title">
-                    <span class="chat-avatar"><i class="fa-solid fa-sparkles"/></span>
+                    <span class="chat-avatar">
+                        <img src="/images/pictures/chatbot.jpeg" alt="AI Assistant Avatar" />
+                    </span>
                     <div>
                         <strong>{{ title }}</strong>
                         <span :class="{offline: hasError}">
@@ -239,6 +241,13 @@ const copyResponse = async (content) => {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    overflow: hidden;
+}
+
+.chat-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .status-dot {
