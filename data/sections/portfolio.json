@@ -26,224 +26,243 @@
             "items": [
                 {
                     "id": 1,
-                    "img": "images/portfolio/project-logo-3.png",
+                    "img": "images/portfolio/project-logo-1.png",
                     "fallbackFaIcon": "",
                     "fallbackFaIconColor": null,
                     "category": "productivity",
                     "locales": {
+                        "id": {
+                            "title": "Vehicle Traceability (LDCM Scanning Software)",
+                            "description": "Aplikasi desktop untuk proses scanning VIN dan LDCM di operasi manufaktur. Backend C# Web API di IIS Server, frontend WinForms di Visual Studio. Operator dapat login, scan barcode VIN, validasi data kendaraan, dan melakukan aksi confirm atau reject berdasarkan hasil scan. Termasuk modul konfirmasi status LDCM dengan indikator visual OK/NG, penanganan error untuk data VIN yang tidak valid atau hilang, dan integrasi dengan database backend untuk akurasi data, traceability, dan alur kerja operasional yang efisien.",
+                            "tags": ["C#", ".NET", "WinForms", "SQL Server", "IIS", "Web API", "Desktop"]
+                        },
                         "en": {
-                            "title": "BrainPulse",
-                            "description": "<b>BrainPulse</b> is your ultimate productivity app, helping you manage tasks, organize your schedule, and boost your focus. With its sleek and modern interface, BrainPulse offers features like task lists, reminders, goal tracking, and customizable productivity metrics. Whether you're a student, professional, or anyone looking to optimize their time and efficiency, BrainPulse is your go-to app for achieving more while maintaining work-life balance.",
-                            "tags": ["app", "productivity", "tasks", "focus"]
+                            "title": "Vehicle Traceability (LDCM Scanning Software)",
+                            "description": "Desktop application for VIN and LDCM scanning processes in manufacturing operations. Backend C# Web API on IIS Server, frontend WinForms in Visual Studio. Operators can log in, scan VIN barcodes, validate vehicle data, and perform confirm or reject actions based on scan results. Includes confirmation module to verify LDCM status with visual OK/NG indicators, error handling for invalid or missing VIN data, and seamless backend database integration for data accuracy, traceability, and efficient operational workflows.",
+                            "tags": ["C#", ".NET", "WinForms", "SQL Server", "IIS", "Web API", "Desktop"]
                         }
                     },
-                    "links": [
-                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
-                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"}
-                    ]
+                    "links": []
                 },
                 {
                     "id": 2,
+                    "img": "images/portfolio/project-logo-2.png",
+                    "fallbackFaIcon": "",
+                    "fallbackFaIconColor": null,
+                    "category": "productivity",
+                    "locales": {
+                        "id": {
+                            "title": "Vehicle Data Warehouse (OVOID)",
+                            "description": "Platform yang mengintegrasikan beberapa sistem yang ada menjadi platform data warehouse berdasarkan kunci dasar Vehicle ID (VIN No). Sistem ini menyediakan semua data terkait kendaraan dari awal hingga akhir siklus hidup produksi mobil (dari perencanaan hingga selesai produksi, dan juga pengiriman). Dirancang untuk dapat menambahkan sistem apa pun yang ada di masa depan sehingga platform akan menjadi feed untuk sistem Big Data.",
+                            "tags": ["JavaScript", "TypeScript", "React.js", "Express.js", "PostgreSQL", "CitusData", "Microservices", "Micro-frontend", "ETL", "Docker", "Kubernetes", "Apache Kafka", "Apache NiFi", "Apache Airflow"]
+                        },
+                        "en": {
+                            "title": "Vehicle Data Warehouse (OVOID)",
+                            "description": "Platform that integrates several existing systems into a data warehouse platform based on basic key Vehicle ID (VIN No). This system provides all vehicle-related data from end to end of car manufacturing life cycle (from planning until finish production, and also delivery). Designed to be able to add any system that may exist in the future so that the platform will be feed for Big Data system.",
+                            "tags": ["JavaScript", "TypeScript", "React.js", "Express.js", "PostgreSQL", "CitusData", "Microservices", "Micro-frontend", "ETL", "Docker", "Kubernetes", "Apache Kafka", "Apache NiFi", "Apache Airflow"]
+                        }
+                    },
+                    "links": []
+                },
+                {
+                    "id": 3,
+                    "img": "images/portfolio/project-logo-3.png",
+                    "fallbackFaIcon": "",
+                    "fallbackFaIconColor": null,
+                    "category": "utilities",
+                    "locales": {
+                        "id": {
+                            "title": "Electronic Delivery Check List (E-DCL)",
+                            "description": "Aplikasi web dan mobile untuk melacak pengiriman dari penjemputan kontainer di lokasi asal hingga pengiriman ke tujuan. Menyediakan GPS tracking real-time, daftar periksa digital, dan pembaruan status. Mendukung monitoring truk vendor, mencatat milestone pengiriman, dan terintegrasi dengan sistem logistik internal Toyota untuk menyelaraskan operasi dan meningkatkan kinerja pengiriman.",
+                            "tags": ["C#", "ASP.NET", "SQL Server", "IIS", "GPS Tracking", "Web", "Mobile"]
+                        },
+                        "en": {
+                            "title": "Electronic Delivery Check List (E-DCL)",
+                            "description": "Web-based and mobile-enabled application designed to track shipments from container pickup at the origin location to delivery at the destination. Provides real-time GPS tracking, digital checklists, and status updates. Supports vendor truck monitoring, records delivery milestones, and integrates with internal Toyota logistics systems to streamline operations and improve delivery performance.",
+                            "tags": ["C#", "ASP.NET", "SQL Server", "IIS", "GPS Tracking", "Web", "Mobile"]
+                        }
+                    },
+                    "links": []
+                },
+                {
+                    "id": 4,
+                    "img": "images/portfolio/project-logo-4.png",
+                    "fallbackFaIcon": "",
+                    "fallbackFaIconColor": null,
+                    "category": "productivity",
+                    "locales": {
+                        "id": {
+                            "title": "ERP System for Manufacturing Engine Process",
+                            "description": "Aplikasi web-based ERP untuk membantu pekerja dalam proses manufaktur dari bahan baku menjadi produk mesin. Dibangun dengan arsitektur microservices, sistem ini memungkinkan pelacakan cacat, perhitungan biaya, dan visualisasi data melalui grafik interaktif untuk analisis dan pengambilan keputusan yang lebih baik.",
+                            "tags": ["Vue.js", "CoreUI", "Express.js", "JavaScript", "SQL Server", "Nginx", "Node.js", "Microservices", "Micro-frontend"]
+                        },
+                        "en": {
+                            "title": "ERP System for Manufacturing Engine Process",
+                            "description": "Web-based ERP application designed to assist workers in the manufacturing process from raw materials into engine products. Built with microservices architecture, this system enables defect tracking, cost calculation, and data visualization through interactive charts for better analysis and decision-making.",
+                            "tags": ["Vue.js", "CoreUI", "Express.js", "JavaScript", "SQL Server", "Nginx", "Node.js", "Microservices", "Micro-frontend"]
+                        }
+                    },
+                    "links": []
+                },
+                {
+                    "id": 5,
+                    "img": "images/portfolio/project-logo-5.png",
+                    "fallbackFaIcon": "",
+                    "fallbackFaIconColor": null,
+                    "category": "productivity",
+                    "locales": {
+                        "id": {
+                            "title": "Visitor Management System",
+                            "description": "Sistem manajemen pengunjung berbasis web yang memungkinkan pendaftaran mandiri melalui formulir kedatangan. Sistem mencatat aktivitas pengunjung, mendukung pelacakan, blacklisting, dan pengambilan citra pengunjung. Terintegrasi dengan kamera pengenalan wajah, memproses citra pengunjung dan menyimpannya dalam aplikasi untuk keamanan dan monitoring. Termasuk analitik prediktif untuk memperkirakan jumlah pengunjung di masa depan.",
+                            "tags": ["Vuexy", "FastAPI", "Python", "JavaScript", "SQL Server", "Node.js", "Docker", "Facial Recognition"]
+                        },
+                        "en": {
+                            "title": "Visitor Management System",
+                            "description": "Web-based Visitor Management System that enables self-registration via an arrival form. Records visitor activities, supports tracking, blacklisting, and visitor image capturing. Integrated with facial recognition cameras, processes visitor images and stores them in the application for security and monitoring. Includes predictive analytics to estimate future visitor numbers.",
+                            "tags": ["Vuexy", "FastAPI", "Python", "JavaScript", "SQL Server", "Node.js", "Docker", "Facial Recognition"]
+                        }
+                    },
+                    "links": []
+                },
+                {
+                    "id": 6,
                     "img": "images/portfolio/project-logo-6.png",
                     "fallbackFaIcon": "",
                     "fallbackFaIconColor": null,
                     "category": "productivity",
                     "locales": {
+                        "id": {
+                            "title": "EPKD Connectivity",
+                            "description": "Aplikasi manajemen peran untuk karyawan, memungkinkan kontrol akses yang aman dan penugasan peran pengguna. Setelah mengembangkan sistem autentikasi pengguna, fokus beralih ke pengembangan layanan pemeliharaan cetak. Termasuk merancang kebutuhan data dan mengimplementasikan aplikasi web yang dapat menjadwalkan pemeliharaan dan menggunakan hasil perhitungan produksi untuk perencanaan pemeliharaan yang tepat waktu dan efektif, mengurangi downtime dan meningkatkan efisiensi produksi.",
+                            "tags": ["Vue.js", "CoreUI", "Express.js", "JavaScript", "PostgreSQL", "SQL Server", "Nginx", "Node.js", "Docker", "Kubernetes", "Microservices", "Micro-frontend"]
+                        },
                         "en": {
-                            "title": "Stackers",
-                            "description": "<b>Stackers</b> is your all-in-one organization and note-taking app, designed to streamline your digital life. With its seamless integration of task management, note organization, and cloud storage, Stackers helps you stay organized and productive. Create to-do lists, jot down ideas, and sync your notes across devices effortlessly. Whether you're a student, professional, or anyone seeking a clutter-free digital workspace, Stackers is here to elevate your organizational game.",
-                            "tags": ["app", "organization", "notes", "productivity"]
+                            "title": "EPKD Connectivity",
+                            "description": "Role management application for employees, enabling secure access control and user role assignment. After developing a user authentication system, focus shifted to developing a die maintenance service application. Includes designing data requirements and implementing a web application that can schedule maintenance and utilizes production calculation results to ensure timely and effective maintenance planning, reducing downtime and improving overall production efficiency.",
+                            "tags": ["Vue.js", "CoreUI", "Express.js", "JavaScript", "PostgreSQL", "SQL Server", "Nginx", "Node.js", "Docker", "Kubernetes", "Microservices", "Micro-frontend"]
                         }
                     },
-                    "links": [
-                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
-                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"}
-                    ]
-                },
-                {
-                    "id": 3,
-                    "img": null,
-                    "fallbackFaIcon": "fa-solid fa-crow",
-                    "fallbackFaIconColor": "#7c4d91",
-                    "category": "productivity",
-                    "locales": {
-                        "en": {
-                            "title": "Bird Tracker",
-                            "description": "Discover and document the world of birds with <b>Bird Tracker</b>! Whether you're a seasoned birdwatcher or just starting out, this app helps you identify species, log sightings, and track migration patterns. Use AI-powered recognition, interactive maps, and detailed bird profiles to enhance your birdwatching experience. Get closer to nature with <b>Bird Tracker</b>!",
-                            "tags": ["birdwatching", "nature", "wildlife", "tracking", "outdoors"]
-                        }
-                    },
-                    "links": [
-                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
-                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"},
-                        {"faIcon": "fa-brands fa-windows", "href": "https://apps.microsoft.com/home", "stringKey": "view_on_windows_store"}
-                    ]
-                },
-                {
-                    "id": 4,
-                    "img": "images/portfolio/project-logo-2.png",
-                    "fallbackFaIcon": "",
-                    "fallbackFaIconColor": null,
-                    "category": "utilities",
-                    "locales": {
-                        "en": {
-                            "title": "Snappy",
-                            "description": "<b>Snappy</b> is your ultimate photography app, empowering you to capture and edit stunning images effortlessly. With its intuitive interface, Snappy provides a wide range of powerful tools and filters to enhance your photos and bring out your creativity. Whether you're a professional photographer or just a hobbyist, Snappy offers features like manual controls, advanced editing options, and AI-powered enhancements to take your photography to the next level.",
-                            "tags": ["app", "photography", "camera"]
-                        }
-                    },
-                    "links": [
-                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
-                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"}
-                    ]
-                },
-                {
-                    "id": 5,
-                    "img": null,
-                    "fallbackFaIcon": "fa-solid fa-hippo",
-                    "fallbackFaIconColor": "#1c875b",
-                    "category": "productivity",
-                    "locales": {
-                        "en": {
-                            "title": "Hippo",
-                            "description": "Meet <b>Hippo</b>, the playful learning companion for kids! Designed to make education fun and interactive, <b>Hippo</b> offers engaging activities, colorful games, and brain-boosting challenges to help children develop essential skills. Whether it’s math, reading, or problem-solving, this app keeps young minds curious and excited to learn. Join the adventure and watch your little one grow with <b>Hippo</b>!",
-                            "tags": ["kids", "learning", "education", "fun", "interactive"]
-                        }
-                    },
-                    "links": [
-                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
-                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"},
-                        {"faIcon": "fa-brands fa-windows", "href": "https://apps.microsoft.com/home", "stringKey": "view_on_windows_store"}
-                    ]
-                },
-                {
-                    "id": 6,
-                    "img": "images/portfolio/project-logo-5.png",
-                    "fallbackFaIcon": "",
-                    "fallbackFaIconColor": null,
-                    "category": "utilities",
-                    "locales": {
-                        "en": {
-                            "title": "Sweet Scoops",
-                            "description": "Indulge in the world of delectable desserts with <b>Sweet Scoops</b>! This app is a dessert lover's paradise, offering a wide range of mouthwatering recipes, step-by-step instructions, and videos for creating your favorite sweets. From creamy ice creams to irresistible pastries, <b>Sweet Scoops</b> has you covered for all your dessert cravings. Unleash your inner pastry chef and treat yourself to a delightful dessert experience.",
-                            "tags": ["app", "food", "desserts", "recipes"]
-                        }
-                    },
-                    "links": [
-                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
-                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"}
-                    ]
+                    "links": []
                 },
                 {
                     "id": 7,
-                    "img": "images/portfolio/project-logo-9.png",
-                    "fallbackFaIcon": "",
-                    "fallbackFaIconColor": null,
-                    "category": "social",
-                    "locales": {
-                        "en": {
-                            "title": "RockVerse",
-                            "description": "Step into the electrifying world of rock music with <b>RockVerse</b>! This app is a haven for rock enthusiasts, offering a vast collection of classic and modern rock tracks, curated playlists, and behind-the-scenes content. Whether you're a die-hard fan or just discovering the genre, <b>RockVerse</b> brings you closer to the heart and soul of rock and roll. Crank up the volume and let the rock 'n' roll spirit run wild!",
-                            "tags": ["app", "music", "rock", "entertainment"]
-                        }
-                    },
-                    "links": [
-                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
-                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"},
-                        {"faIcon": "fa-brands fa-windows", "href": "https://apps.microsoft.com/home", "stringKey": "view_on_windows_store"}
-                    ]
-                },
-                {
-                    "id": 8,
-                    "img": "images/portfolio/project-logo-4.png",
+                    "img": "images/portfolio/project-logo-7.png",
                     "fallbackFaIcon": "",
                     "fallbackFaIconColor": null,
                     "category": "utilities",
                     "locales": {
+                        "id": {
+                            "title": "File Sharing Management System",
+                            "description": "Aplikasi cloud storage berbasis web untuk manajemen dokumen yang efisien. Memungkinkan pengguna untuk menyimpan, mengatur, dan berbagi file dengan aman dengan orang lain. Sistem memungkinkan ekstraksi file, kontrol akses, dan kolaborasi yang lancar, memastikan dokumen mudah diakses sambil mempertahankan keamanan dan izin pengguna.",
+                            "tags": ["PHP", "JavaScript", "Laravel", "Lumen", "jQuery", "Elasticsearch", "PostgreSQL", "MinIO"]
+                        },
                         "en": {
-                            "title": "LiveScore Pro",
-                            "description": "Stay ahead of the game with <b>LiveScore Pro</b>! Get real-time football scores, goal updates, and match results from leagues worldwide. Never miss a moment of the action!",
-                            "tags": ["football", "scores", "sports", "results", "updates"]
+                            "title": "File Sharing Management System",
+                            "description": "Web-based cloud storage application designed for efficient document management. Enables users to store, organize, and share files securely with others. Allows file extraction, access control, and seamless collaboration, ensuring documents are easily accessible while maintaining security and user permissions.",
+                            "tags": ["PHP", "JavaScript", "Laravel", "Lumen", "jQuery", "Elasticsearch", "PostgreSQL", "MinIO"]
                         }
                     },
-                    "links": [
-                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
-                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"}
-                    ]
+                    "links": []
+                },
+                {
+                    "id": 8,
+                    "img": "images/portfolio/project-logo-8.png",
+                    "fallbackFaIcon": "",
+                    "fallbackFaIconColor": null,
+                    "category": "utilities",
+                    "locales": {
+                        "id": {
+                            "title": "Tour & Tourism Mitra Travelaja",
+                            "description": "Aplikasi Mobile Point of Sale (POS) untuk memfasilitasi pembelian tiket di loket tiket. Aplikasi memungkinkan pemrosesan penjualan tiket, pencetak struk transaksi, dan penggunaan tiket melalui pemindaian QR code. Tujuannya adalah untuk menyederhanakan dan menyederhanakan proses pemesanan tiket untuk layanan pariwisata, memberikan pengalaman yang lancar baik untuk pelanggan maupun operator loket.",
+                            "tags": ["Kotlin", "XML", "Material Design 3", "Android", "PostgreSQL", "Android Studio"]
+                        },
+                        "en": {
+                            "title": "Tour & Tourism Mitra Travelaja",
+                            "description": "Mobile Point of Sale (POS) application designed to facilitate ticket purchases at ticket counters. Enables processing of ticket sales, printing of transaction receipts, and use of tickets through QR code scanning. Goal is to streamline and simplify the ticketing process for tourism services, providing a seamless experience for both customers and counter operators.",
+                            "tags": ["Kotlin", "XML", "Material Design 3", "Android", "PostgreSQL", "Android Studio"]
+                        }
+                    },
+                    "links": []
                 },
                 {
                     "id": 9,
-                    "img": null,
-                    "fallbackFaIcon": "fa-solid fa-paper-plane",
-                    "fallbackFaIconColor": "#4a7ba1",
-                    "category": "social",
+                    "img": "images/portfolio/project-logo-9.png",
+                    "fallbackFaIcon": "",
+                    "fallbackFaIconColor": null,
+                    "category": "productivity",
                     "locales": {
+                        "id": {
+                            "title": "Continuing Professional Development Webinar",
+                            "description": "Aplikasi web untuk seminar online, terintegrasi dengan Zoom untuk sesi langsung. Termasuk berbagai kursus, tugas kuis, dan pelacakan pencapaian. Berfungsi sebagai platform pembelajaran interaktif di mana peserta dapat terlibat dengan konten edukatif, mengikuti kuis, dan mendapatkan sertifikat atau pencapaian berdasarkan progres mereka.",
+                            "tags": ["HTML", "CSS", "JavaScript", "Laravel", "Bootstrap", "Vue.js", "React.js", "Google Cloud Spanner", "Node.js", "Zoom Integration"]
+                        },
                         "en": {
-                            "title": "Paper Plane",
-                            "description": "Stay connected effortlessly with <b>Paper Plane</b>, the fast and secure messaging app designed for seamless communication. Send messages, share photos, and make voice or video calls with ease. With end-to-end encryption and a sleek, user-friendly interface, <b>Paper Plane</b> ensures your conversations are private and instant. Whether you're chatting with friends, family, or colleagues, experience messaging like never before!",
-                            "tags": ["messaging", "chat", "communication", "secure", "social"]
+                            "title": "Continuing Professional Development Webinar",
+                            "description": "Web application for online seminars, integrating with Zoom for live sessions. Includes various courses, quiz assignments, and achievement tracking. Serves as an interactive learning platform where participants can engage in educational content, take quizzes, and earn certificates or achievements based on their progress.",
+                            "tags": ["HTML", "CSS", "JavaScript", "Laravel", "Bootstrap", "Vue.js", "React.js", "Google Cloud Spanner", "Node.js", "Zoom Integration"]
                         }
                     },
-                    "links": [
-                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
-                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"},
-                        {"faIcon": "fa-brands fa-windows", "href": "https://apps.microsoft.com/home", "stringKey": "view_on_windows_store"}
-                    ]
+                    "links": []
                 },
                 {
                     "id": 10,
                     "img": null,
-                    "fallbackFaIcon": "fa-solid fa-crown",
-                    "fallbackFaIconColor": "#c5cc8f",
+                    "fallbackFaIcon": "fa-solid fa-users",
+                    "fallbackFaIconColor": "#4a7ba1",
                     "category": "productivity",
                     "locales": {
+                        "id": {
+                            "title": "Pengembangan Aplikasi Pengelolaan Presensi dan Perizinan Asrama Mahasiswa Kampus Polban",
+                            "description": "Aplikasi berbasis web untuk mengelola kehadiran dan permintaan izin asrama mahasiswa di Politeknik Negeri Bandung (Polban). Sistem memungkinkan administrator untuk melacak kehadiran mahasiswa secara efisien dan memproses permintaan izin.",
+                            "tags": ["PHP", "HTML", "CSS", "JavaScript", "SQL", "Laravel", "Bootstrap", "React.js", "MySQL"]
+                        },
                         "en": {
-                            "title": "Chess Academy",
-                            "description": "Master the game of kings with <b>Chess Academy</b>! Whether you're a beginner or a seasoned player, this app offers interactive lessons, AI-powered puzzles, and strategic challenges to sharpen your skills. Learn from grandmasters, practice tactics, and improve your gameplay with personalized feedback. Checkmate your way to the top with <b>Chess Academy</b>!",
-                            "tags": ["chess", "strategy", "learning", "training", "education"]
+                            "title": "Student Dormitory Attendance and Permission Management System (Polban)",
+                            "description": "Web-based application designed to manage student attendance and permission requests for the Politeknik Negeri Bandung (Polban) campus dormitory. Enables administrators to efficiently track student attendance and process permission requests.",
+                            "tags": ["PHP", "HTML", "CSS", "JavaScript", "SQL", "Laravel", "Bootstrap", "React.js", "MySQL"]
                         }
                     },
-                    "links": [
-                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
-                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"},
-                        {"faIcon": "fa-brands fa-windows", "href": "https://apps.microsoft.com/home", "stringKey": "view_on_windows_store"}
-                    ]
+                    "links": []
                 },
                 {
                     "id": 11,
-                    "img": "images/portfolio/project-logo-1.png",
-                    "fallbackFaIcon": "",
-                    "fallbackFaIconColor": null,
-                    "category": "utilities",
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-shopping-cart",
+                    "fallbackFaIconColor": "#1c875b",
+                    "category": "productivity",
                     "locales": {
+                        "id": {
+                            "title": "Depot Online Kurban",
+                            "description": "Aplikasi berbasis web mirip e-commerce untuk administrator, pengguna pembelian, dan pemilik depot untuk memfasilitasi pembelian dan penjualan hewan kurban secara online. Platform memungkinkan manajemen transaksi, pelacakan pesanan, pelacakan lokasi penjualan melalui peta interaktif, dan kontrol akses berbasis peran pengguna, memastikan pengalaman pembelian yang lancar dan terorganisir dengan baik.",
+                            "tags": ["PHP", "HTML", "CSS", "JavaScript", "SQL", "Laravel", "Jquery", "Bootstrap", "leaflet.js", "MySQL"]
+                        },
                         "en": {
-                            "title": "SmartCash",
-                            "description": "<b>SmartCash</b> is your smart companion for personal finance, empowering you to take control of your money effortlessly. With its user-friendly interface, SmartCash provides real-time tracking of your expenses and income, enabling you to identify spending patterns and make informed financial decisions. Stay on top of your budget as SmartCash offers personalized recommendations to save money and achieve your financial goals without compromising your lifestyle.",
-                            "tags": ["app", "finance", "money", "budget"]
+                            "title": "Depot Online Kurban",
+                            "description": "Web-based e-commerce-like application designed for administrators, purchasing users, and depot owners to facilitate the online buying and selling of Qurban livestock. Enables efficient transaction management, order tracking, sales location tracking via interactive map, and user role-based access control, ensuring a seamless and well-organized purchasing experience.",
+                            "tags": ["PHP", "HTML", "CSS", "JavaScript", "SQL", "Laravel", "Jquery", "Bootstrap", "leaflet.js", "MySQL"]
                         }
                     },
-                    "links": [
-                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
-                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"}
-                    ]
+                    "links": []
                 },
                 {
                     "id": 12,
-                    "img": "images/portfolio/project-logo-7.png",
-                    "fallbackFaIcon": "",
-                    "fallbackFaIconColor": null,
-                    "category": "productivity",
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-gamepad",
+                    "fallbackFaIconColor": "#c5cc8f",
+                    "category": "utilities",
                     "locales": {
+                        "id": {
+                            "title": "Android Mobile Game",
+                            "description": "Game mobile Android terinspirasi dari mekanika Agar.io dan Feeding Frenzy. Pelaer mengontrol ikan yang bertambah ukuran dengan memakan ikan yang lebih kecil. Game memiliki bot yang mengejar dan menantang pemain. Dibangun menggunakan Unity dan C#, dengan desain karakter dan lingkungan 2D yang dibuat di Adobe Illustrator.",
+                            "tags": ["C#", "Unity", "Android", "Mobile Game", "Adobe Illustrator", "2D Game"]
+                        },
                         "en": {
-                            "title": "MailM8",
-                            "description": "<b>MailM8</b> is your intelligent email companion, revolutionizing the way you manage and interact with your inbox. With advanced AI-powered features, <b>MailM8</b> helps you declutter your email, prioritize important messages, and compose smart replies in a breeze. Say goodbye to email overwhelm and hello to a more efficient and organized communication experience with <b>MailM8</b>.",
-                            "tags": ["app", "email", "communication", "productivity"]
+                            "title": "Android Mobile Game",
+                            "description": "Android mobile game inspired by the mechanics of Agar.io and Feeding Frenzy. Players control a fish that increases in size by consuming smaller fish. Features bots that chase and challenge the player. Developed using Unity and C#, with character and environment designs created in Adobe Illustrator.",
+                            "tags": ["C#", "Unity", "Android", "Mobile Game", "Adobe Illustrator", "2D Game"]
                         }
                     },
-                    "links": [
-                        {"faIcon": "fa-brands fa-apple", "href": "https://www.apple.com/br/app-store/", "stringKey": "view_on_app_store"},
-                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store", "stringKey": "view_on_google_play"}
-                    ]
+                    "links": []
                 }
             ]
         }
