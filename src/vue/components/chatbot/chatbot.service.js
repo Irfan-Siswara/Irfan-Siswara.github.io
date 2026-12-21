@@ -1,4 +1,4 @@
-const endpoint = import.meta.env.VITE_AI_CHAT_ENDPOINT || "/api/ai/chat"
+const endpoint = import.meta.env.VITE_AI_CHAT_ENDPOINT || "/api/chat"
 
 export const sendChatMessages = async (messages) => {
     const response = await fetch(endpoint, {

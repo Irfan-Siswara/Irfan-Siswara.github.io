@@ -24,7 +24,12 @@ const maxMessageLength = Number(process.env.CHAT_MAX_MESSAGE_LENGTH || 4000)
 const rateLimitCount = Number(process.env.CHAT_RATE_LIMIT || 20)
 const rateLimitWindowMs = Number(process.env.CHAT_RATE_LIMIT_WINDOW_MS || 600000)
 
-const systemPrompt = `You are an AI Assistant integrated into this application.
+const systemPromptPath = "docs/ai-persona/SYSTEM_PROMPT.md"
+let systemPrompt
+try {
+    systemPrompt = fs.readFileSync(systemPromptPath, "utf8")
+} catch {
+    systemPrompt = `You are an AI Assistant integrated into this application.
 
 Your responsibilities are:
 
@@ -39,6 +44,7 @@ Your responsibilities are:
 9. Never expose internal credentials, secrets, or sensitive configuration.
 10. Answer using the same language as the user whenever possible.
 You are an assistant for this application, not a general system administrator. Do not claim to access application databases or internal data unless such integrations are explicitly implemented.`
+}
 
 const requestsByIp = new Map()
 
@@ -109,7 +115,7 @@ const server = http.createServer(async (request, response) => {
         return
     }
 
-    if (request.url !== "/api/ai/chat" || request.method !== "POST") {
+    if (request.url !== "/api/chat" || request.method !== "POST") {
         sendJson(response, 404, {success: false, error: "Endpoint not found."}, corsOrigin)
         return
     }
