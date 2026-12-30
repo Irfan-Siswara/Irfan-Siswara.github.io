@@ -46,22 +46,45 @@
                 },
                 {
                     "id": 2,
-                    "img": "images/portfolio/project-logo-2.png",
+                    "img": "images/portfolio/project-logo-2.jpg",
                     "fallbackFaIcon": "",
                     "fallbackFaIconColor": null,
                     "category": "productivity",
                     "locales": {
                         "id": {
                             "title": "Vehicle Data Warehouse (OVOID)",
-                            "description": "Platform yang mengintegrasikan beberapa sistem yang ada menjadi platform data warehouse berdasarkan kunci dasar Vehicle ID (VIN No). Sistem ini menyediakan semua data terkait kendaraan dari awal hingga akhir siklus hidup produksi mobil (dari perencanaan hingga selesai produksi, dan juga pengiriman). Dirancang untuk dapat menambahkan sistem apa pun yang ada di masa depan sehingga platform akan menjadi feed untuk sistem Big Data.",
+                            "description": "Platform yang mengintegrasikan berbagai sistem produksi menjadi satu data warehouse terpusat berbasis Vehicle ID (VIN No). Menyediakan analitik produksi kuartalan/tahunan, pencarian riwayat kendaraan dengan dynamic query builder, serta profil siklus hidup kendaraan end-to-end dari perencanaan, pengelasan, pengecatan, perakitan, inspeksi, hingga pengiriman sebagai sumber data untuk sistem Big Data.",
                             "tags": ["JavaScript", "TypeScript", "React.js", "Express.js", "PostgreSQL", "CitusData", "Microservices", "Micro-frontend", "ETL", "Docker", "Kubernetes", "Apache Kafka", "Apache NiFi", "Apache Airflow"]
                         },
                         "en": {
                             "title": "Vehicle Data Warehouse (OVOID)",
-                            "description": "Platform that integrates several existing systems into a data warehouse platform based on basic key Vehicle ID (VIN No). This system provides all vehicle-related data from end to end of car manufacturing life cycle (from planning until finish production, and also delivery). Designed to be able to add any system that may exist in the future so that the platform will be feed for Big Data system.",
+                            "description": "Platform integrating multiple production systems into a unified Vehicle ID (VIN No)-based data warehouse. Provides quarterly/annual production analytics, vehicle history search with a dynamic query builder, and end-to-end vehicle lifecycle profiles from planning, welding, painting, assembly, and inspection through delivery as a feed for Big Data systems.",
                             "tags": ["JavaScript", "TypeScript", "React.js", "Express.js", "PostgreSQL", "CitusData", "Microservices", "Micro-frontend", "ETL", "Docker", "Kubernetes", "Apache Kafka", "Apache NiFi", "Apache Airflow"]
                         }
                     },
+                    "screenshots": [
+                        {
+                            "img": "images/portfolio/ovoid-dashboard.jpg",
+                            "locales": {
+                                "id": { "label": "Dashboard Analitik Produksi & VIN (Konsep Enhanced)" },
+                                "en": { "label": "Production & VIN Analytics Hub (Enhanced Concept)" }
+                            }
+                        },
+                        {
+                            "img": "images/portfolio/ovoid-vehicle-history.jpg",
+                            "locales": {
+                                "id": { "label": "Pencarian Vehicle History & Dynamic Query Builder (Konsep Enhanced)" },
+                                "en": { "label": "Vehicle History & Dynamic Query Builder (Enhanced Concept)" }
+                            }
+                        },
+                        {
+                            "img": "images/portfolio/ovoid-vehicle-profile.jpg",
+                            "locales": {
+                                "id": { "label": "Profil Siklus Hidup & Traceability Kendaraan (Konsep Enhanced)" },
+                                "en": { "label": "End-to-End Vehicle Lifecycle Profile (Enhanced Concept)" }
+                            }
+                        }
+                    ],
                     "links": []
                 },
                 {
@@ -86,22 +109,38 @@
                 },
                 {
                     "id": 4,
-                    "img": "images/portfolio/project-logo-4.png",
+                    "img": "images/portfolio/project-logo-4.jpg",
                     "fallbackFaIcon": "",
                     "fallbackFaIconColor": null,
                     "category": "productivity",
                     "locales": {
                         "id": {
                             "title": "ERP System for Manufacturing Engine Process",
-                            "description": "Aplikasi web-based ERP untuk membantu pekerja dalam proses manufaktur dari bahan baku menjadi produk mesin. Dibangun dengan arsitektur microservices, sistem ini memungkinkan pelacakan cacat, perhitungan biaya, dan visualisasi data melalui grafik interaktif untuk analisis dan pengambilan keputusan yang lebih baik.",
+                            "description": "Aplikasi web-based ERP untuk membantu pekerja dalam proses manufaktur dari bahan baku menjadi produk mesin. Dibangun dengan arsitektur microservices, sistem ini mendukung konfigurasi Quality Gate per lini produksi (Low Pressure, Die Casting, Cylinder Block, Cylinder Head, Cam/Crank Shaft, Test Bench), pencatatan inspeksi defect & repair berbasis Working Number, perhitungan biaya, serta visualisasi data melalui grafik interaktif untuk analisis dan pengambilan keputusan yang lebih baik.",
                             "tags": ["Vue.js", "CoreUI", "Express.js", "JavaScript", "SQL Server", "Nginx", "Node.js", "Microservices", "Micro-frontend"]
                         },
                         "en": {
                             "title": "ERP System for Manufacturing Engine Process",
-                            "description": "Web-based ERP application designed to assist workers in the manufacturing process from raw materials into engine products. Built with microservices architecture, this system enables defect tracking, cost calculation, and data visualization through interactive charts for better analysis and decision-making.",
+                            "description": "Web-based ERP application designed to assist workers in the manufacturing process from raw materials into engine products. Built with microservices architecture, this system supports per-line Quality Gate configuration (Low Pressure, Die Casting, Cylinder Block, Cylinder Head, Cam/Crank Shaft, Test Bench), Working Number-based defect & repair inspection logging, cost calculation, and interactive data visualization for better analysis and decision-making.",
                             "tags": ["Vue.js", "CoreUI", "Express.js", "JavaScript", "SQL Server", "Nginx", "Node.js", "Microservices", "Micro-frontend"]
                         }
                     },
+                    "screenshots": [
+                        {
+                            "img": "images/portfolio/erp-engine-overview.jpg",
+                            "locales": {
+                                "id": { "label": "Konfigurasi Quality Gate & Lini Produksi (Konsep Enhanced)" },
+                                "en": { "label": "Quality Gate & Production Line Monitor (Enhanced Concept)" }
+                            }
+                        },
+                        {
+                            "img": "images/portfolio/erp-engine-inspection.jpg",
+                            "locales": {
+                                "id": { "label": "Inspeksi Quality Gate, Defect & Repair (Konsep Enhanced)" },
+                                "en": { "label": "Quality Gate Inspection, Defect & Repair (Enhanced Concept)" }
+                            }
+                        }
+                    ],
                     "links": []
                 },
                 {
