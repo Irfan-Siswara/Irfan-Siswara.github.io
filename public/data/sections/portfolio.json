@@ -86,22 +86,38 @@
                 },
                 {
                     "id": 4,
-                    "img": "images/portfolio/project-logo-4.png",
+                    "img": "images/portfolio/project-logo-4.jpg",
                     "fallbackFaIcon": "",
                     "fallbackFaIconColor": null,
                     "category": "productivity",
                     "locales": {
                         "id": {
                             "title": "ERP System for Manufacturing Engine Process",
-                            "description": "Aplikasi web-based ERP untuk membantu pekerja dalam proses manufaktur dari bahan baku menjadi produk mesin. Dibangun dengan arsitektur microservices, sistem ini memungkinkan pelacakan cacat, perhitungan biaya, dan visualisasi data melalui grafik interaktif untuk analisis dan pengambilan keputusan yang lebih baik.",
+                            "description": "Aplikasi web-based ERP untuk membantu pekerja dalam proses manufaktur dari bahan baku menjadi produk mesin. Dibangun dengan arsitektur microservices, sistem ini mendukung konfigurasi Quality Gate per lini produksi (Low Pressure, Die Casting, Cylinder Block, Cylinder Head, Cam/Crank Shaft, Test Bench), pencatatan inspeksi defect & repair berbasis Working Number, perhitungan biaya, serta visualisasi data melalui grafik interaktif untuk analisis dan pengambilan keputusan yang lebih baik.",
                             "tags": ["Vue.js", "CoreUI", "Express.js", "JavaScript", "SQL Server", "Nginx", "Node.js", "Microservices", "Micro-frontend"]
                         },
                         "en": {
                             "title": "ERP System for Manufacturing Engine Process",
-                            "description": "Web-based ERP application designed to assist workers in the manufacturing process from raw materials into engine products. Built with microservices architecture, this system enables defect tracking, cost calculation, and data visualization through interactive charts for better analysis and decision-making.",
+                            "description": "Web-based ERP application designed to assist workers in the manufacturing process from raw materials into engine products. Built with microservices architecture, this system supports per-line Quality Gate configuration (Low Pressure, Die Casting, Cylinder Block, Cylinder Head, Cam/Crank Shaft, Test Bench), Working Number-based defect & repair inspection logging, cost calculation, and interactive data visualization for better analysis and decision-making.",
                             "tags": ["Vue.js", "CoreUI", "Express.js", "JavaScript", "SQL Server", "Nginx", "Node.js", "Microservices", "Micro-frontend"]
                         }
                     },
+                    "screenshots": [
+                        {
+                            "img": "images/portfolio/erp-engine-overview.jpg",
+                            "locales": {
+                                "id": { "label": "Konfigurasi Quality Gate & Lini Produksi (Konsep Enhanced)" },
+                                "en": { "label": "Quality Gate & Production Line Monitor (Enhanced Concept)" }
+                            }
+                        },
+                        {
+                            "img": "images/portfolio/erp-engine-inspection.jpg",
+                            "locales": {
+                                "id": { "label": "Inspeksi Quality Gate, Defect & Repair (Konsep Enhanced)" },
+                                "en": { "label": "Quality Gate Inspection, Defect & Repair (Enhanced Concept)" }
+                            }
+                        }
+                    ],
                     "links": []
                 },
                 {
