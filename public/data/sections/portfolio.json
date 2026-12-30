@@ -71,13 +71,6 @@
                             }
                         },
                         {
-                            "img": "images/portfolio/ovoid-vehicle-history.jpg",
-                            "locales": {
-                                "id": { "label": "Pencarian Vehicle History & Dynamic Query Builder (Konsep Enhanced)" },
-                                "en": { "label": "Vehicle History & Dynamic Query Builder (Enhanced Concept)" }
-                            }
-                        },
-                        {
                             "img": "images/portfolio/ovoid-vehicle-profile.jpg",
                             "locales": {
                                 "id": { "label": "Profil Siklus Hidup & Traceability Kendaraan (Konsep Enhanced)" },
@@ -165,22 +158,38 @@
                 },
                 {
                     "id": 6,
-                    "img": "images/portfolio/project-logo-6.png",
+                    "img": "images/portfolio/project-logo-6.jpg",
                     "fallbackFaIcon": "",
                     "fallbackFaIconColor": null,
                     "category": "productivity",
                     "locales": {
                         "id": {
                             "title": "EPKD Connectivity",
-                            "description": "Aplikasi manajemen peran untuk karyawan, memungkinkan kontrol akses yang aman dan penugasan peran pengguna. Setelah mengembangkan sistem autentikasi pengguna, fokus beralih ke pengembangan layanan pemeliharaan cetak. Termasuk merancang kebutuhan data dan mengimplementasikan aplikasi web yang dapat menjadwalkan pemeliharaan dan menggunakan hasil perhitungan produksi untuk perencanaan pemeliharaan yang tepat waktu dan efektif, mengurangi downtime dan meningkatkan efisiensi produksi.",
+                            "description": "Platform Manufacturing Connectivity berbasis micro-frontend dengan manajemen peran (RBAC) dan autentikasi terpusat untuk kontrol akses karyawan serta penugasan hak modul. Mencakup portal peluncur modul operasional (Quality EPKD, Henkaten, KPI, Production Daily), pemantauan log, serta layanan penjadwalan pemeliharaan die (cetak) berbasis hasil kalkulasi produksi untuk mencegah downtime dan meningkatkan efisiensi pabrik.",
                             "tags": ["Vue.js", "CoreUI", "Express.js", "JavaScript", "PostgreSQL", "SQL Server", "Nginx", "Node.js", "Docker", "Kubernetes", "Microservices", "Micro-frontend"]
                         },
                         "en": {
                             "title": "EPKD Connectivity",
-                            "description": "Role management application for employees, enabling secure access control and user role assignment. After developing a user authentication system, focus shifted to developing a die maintenance service application. Includes designing data requirements and implementing a web application that can schedule maintenance and utilizes production calculation results to ensure timely and effective maintenance planning, reducing downtime and improving overall production efficiency.",
+                            "description": "Micro-frontend Manufacturing Connectivity platform featuring centralized authentication and role-based access control (RBAC) for employee permissions. Includes an operational module launcher (Quality EPKD, Henkaten, KPI, Production Daily), access log monitoring, and a die maintenance scheduling service driven by production calculations to reduce downtime and improve plant efficiency.",
                             "tags": ["Vue.js", "CoreUI", "Express.js", "JavaScript", "PostgreSQL", "SQL Server", "Nginx", "Node.js", "Docker", "Kubernetes", "Microservices", "Micro-frontend"]
                         }
                     },
+                    "screenshots": [
+                        {
+                            "img": "images/portfolio/epkd-portal-home.jpg",
+                            "locales": {
+                                "id": { "label": "Portal Launcher & Monitoring Modul (Konsep Enhanced)" },
+                                "en": { "label": "Connectivity Module Portal & Monitoring (Enhanced Concept)" }
+                            }
+                        },
+                        {
+                            "img": "images/portfolio/epkd-portal-login.jpg",
+                            "locales": {
+                                "id": { "label": "Halaman Autentikasi & Akses Berbasis Peran (Konsep Enhanced)" },
+                                "en": { "label": "Role-Based Portal Sign-In (Enhanced Concept)" }
+                            }
+                        }
+                    ],
                     "links": []
                 },
                 {
