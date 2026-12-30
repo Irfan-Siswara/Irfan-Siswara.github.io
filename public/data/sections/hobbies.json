@@ -1,0 +1,288 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleSkills",
+            "locales": {
+                "id": {
+                    "title": "Aktivitas"
+                },
+                "en": {
+                    "title": "Activities"
+                }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "max_items_per_line": 2,
+                "transparent_item_icon_background": false,
+                "small_icons": true,
+                "chart": "pie"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-code",
+                    "fallbackFaIconColor": "#36A2EB",
+                    "percentage": 35,
+                    "locales": {
+                        "id": {
+                        "title": "Coding & Development",
+                        "description": "Mengembangkan aplikasi web, backend system, dan mengeksplorasi teknologi baru.",
+                        "level": null
+                        },
+                        "en": {
+                        "title": "Coding & Development",
+                        "description": "Building web applications, backend systems, and exploring new technologies.",
+                        "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-server",
+                    "fallbackFaIconColor": "#FF6384",
+                    "percentage": 20,
+                    "locales": {
+                        "id": {
+                        "title": "DevOps & Infrastructure",
+                        "description": "Mempelajari deployment workflow, containerization, dan cloud infrastructure.",
+                        "level": null
+                        },
+                        "en": {
+                        "title": "DevOps & Infrastructure",
+                        "description": "Learning deployment workflows, containerization, and cloud infrastructure.",
+                        "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-brain",
+                    "fallbackFaIconColor": "#C5B0FF",
+                    "percentage": 15,
+                    "locales": {
+                        "id": {
+                        "title": "AI & Research",
+                        "description": "Mengeksplorasi Artificial Intelligence, Generative AI, dan automation tools.",
+                        "level": null
+                        },
+                        "en": {
+                        "title": "AI & Research",
+                        "description": "Exploring Artificial Intelligence, Generative AI, and automation tools.",
+                        "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-book",
+                    "fallbackFaIconColor": "#8EE3C5",
+                    "percentage": 10,
+                    "locales": {
+                        "id": {
+                        "title": "Learning",
+                        "description": "Belajar teknologi baru melalui dokumentasi, course, dan hands-on project.",
+                        "level": null
+                        },
+                        "en": {
+                        "title": "Learning",
+                        "description": "Learning new technologies through documentation, courses, and hands-on projects.",
+                        "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 5,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-palette",
+                    "fallbackFaIconColor": "#FFCD56",
+                    "percentage": 10,
+                    "locales": {
+                        "id": {
+                        "title": "UI/UX Design",
+                        "description": "Membuat wireframe, prototype, dan desain interface menggunakan Figma.",
+                        "level": null
+                        },
+                        "en": {
+                        "title": "UI/UX Design",
+                        "description": "Creating wireframes, prototypes, and interface designs using Figma.",
+                        "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 6,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-gamepad",
+                    "fallbackFaIconColor": "#EEB79A",
+                    "percentage": 10,
+                    "locales": {
+                        "id": {
+                        "title": "Gaming & Entertainment",
+                        "description": "Mengisi waktu luang dengan gaming, hiburan, dan refreshing setelah bekerja.",
+                        "level": null
+                        },
+                        "en": {
+                        "title": "Gaming & Entertainment",
+                        "description": "Spending free time gaming, entertainment, and relaxing after work.",
+                        "level": null
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "component": "ArticleSkills",
+            "locales": {
+                "id": {
+                    "title": "Minat Lainnya"
+                },
+                "en": {
+                    "title": "Side Pursuits"
+                }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "max_items_per_line": 1,
+                "transparent_item_icon_background": false,
+                "small_icons": true,
+                "chart": null
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-robot",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "id": {
+                            "title": "Artificial Intelligence",
+                            "description": "Mengeksplorasi <strong>Artificial Intelligence</strong>, <strong>Generative AI</strong>, automation tools, dan implementasi AI untuk software development.",
+                            "level": null
+                        },
+                        "en": {
+                            "title": "Artificial Intelligence",
+                            "description": "Exploring <strong>Artificial Intelligence</strong>, <strong>Generative AI</strong>, automation tools, and AI implementation for software development.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-keyboard",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "id": {
+                            "title": "Programming",
+                            "description": "Mengeksplorasi coding, algoritma, backend architecture, dan membangun solusi software untuk kebutuhan enterprise.",
+                            "level": null
+                        },
+                        "en": {
+                            "title": "Programming",
+                            "description": "Exploring coding, algorithms, backend architecture, and building software solutions for enterprise needs.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-cloud",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "id": {
+                            "title": "Cloud & DevOps",
+                            "description": "Mempelajari cloud infrastructure, deployment automation, containerization, dan workflow CI/CD.",
+                            "level": null
+                        },
+                        "en": {
+                            "title": "Cloud & DevOps",
+                            "description": "Learning cloud infrastructure, deployment automation, containerization, and CI/CD workflows.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-database",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "id": {
+                            "title": "Data Engineering",
+                            "description": "Tertarik pada data warehouse, ETL process, data pipeline, dan integrasi sistem enterprise.",
+                            "level": null
+                        },
+                        "en": {
+                            "title": "Data Engineering",
+                            "description": "Interested in data warehouse, ETL processes, data pipelines, and enterprise system integration.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 5,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-desktop",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "id": {
+                            "title": "Frontend Development",
+                            "description": "Membangun interface modern dan interaktif menggunakan <strong>React.js</strong>, <strong>Vue.js</strong>, dan teknologi frontend modern.",
+                            "level": null
+                        },
+                        "en": {
+                            "title": "Frontend Development",
+                            "description": "Building modern and interactive interfaces using <strong>React.js</strong>, <strong>Vue.js</strong>, and modern frontend technologies.",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 6,
+                    "dateStart": null,
+                    "img": null,
+                    "fallbackFaIcon": "fa-solid fa-palette",
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "id": {
+                            "title": "UI/UX Design",
+                            "description": "Membuat wireframe, interactive prototype, dan desain interface menggunakan <strong>Figma</strong>.",
+                            "level": null
+                        },
+                        "en": {
+                            "title": "UI/UX Design",
+                            "description": "Creating wireframes, interactive prototypes, and interface designs using <strong>Figma</strong>.",
+                            "level": null
+                        }
+                    }
+                }
+            ]
+            }
+    ]
+}

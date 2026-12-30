@@ -1,0 +1,45 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "irfan-portfolio-chatbot",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-12-30",
+  "rules": [
+    {
+      "type": "Text",
+      "globs": ["**/*.md"],
+      "fallthrough": true
+    }
+  ],
+  "observability": {
+    "enabled": true,
+    "redact_query_string": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "invocation_logs": true,
+      "persist": true
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.1,
+      "persist": true
+    }
+  },
+  "vars": {
+    "NVIDIA_BASE_URL": "https://integrate.api.nvidia.com/v1",
+    "NVIDIA_MODEL": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "NVIDIA_TIMEOUT_MS": "30000",
+    "CORS_ORIGIN": "https://irfan-siswara.github.io,http://localhost:5173",
+    "CHAT_MAX_HISTORY": "12",
+    "CHAT_MAX_MESSAGE_LENGTH": "4000",
+    "CHAT_RATE_LIMIT": "20",
+    "CHAT_RATE_LIMIT_WINDOW_MS": "600000",
+    "TELEGRAM_ENABLED": "true",
+    "TELEGRAM_TIMEOUT_MS": "5000"
+  }
+  // Set secrets via Wrangler CLI (never commit secrets here):
+  //   npx wrangler secret put NVIDIA_API_KEY
+  // Optional Telegram secrets (when TELEGRAM_ENABLED = "true"):
+  //   npx wrangler secret put TELEGRAM_BOT_TOKEN
+  //   npx wrangler secret put TELEGRAM_CHAT_ID
+}

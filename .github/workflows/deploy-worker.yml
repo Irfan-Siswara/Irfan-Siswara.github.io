@@ -1,0 +1,50 @@
+name: Deploy AI Chatbot to Cloudflare Workers
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "cloudflare/**"
+      - "services/**"
+      - "docs/ai-persona/SYSTEM_PROMPT.md"
+      - "tests/chat.test.js"
+      - "wrangler.jsonc"
+      - ".github/workflows/deploy-worker.yml"
+
+jobs:
+  deploy-worker:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run chatbot unit tests
+        run: node --test tests/chat.test.js
+
+      - name: Check Cloudflare credentials
+        id: check_auth
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -n "$CF_TOKEN" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "CLOUDFLARE_API_TOKEN is not set; skipping automated Worker deployment."
+          fi
+
+      - name: Deploy Cloudflare Worker
+        if: steps.check_auth.outputs.enabled == 'true'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: "4.177.0"

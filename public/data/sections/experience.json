@@ -1,0 +1,191 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleTimeline",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "desc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": {"year": 2020, "month": 6},
+                    "dateEnd": {"year": 2020, "month": 7},
+                    "img": "images/places/logo-beet.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "id": {
+                            "title": "Full-Stack Developer Intern",
+                            "description": "Menganalisis kebutuhan bisnis, mendesain database relasional, membuat wireframe UI/UX dan interactive prototype menggunakan <strong>Figma</strong>, serta mengimplementasikan solusi frontend dan backend untuk aplikasi bisnis berbasis web.",
+                            "list": {
+                                "title": "Tanggung Jawab Utama:",
+                                "items": [
+                                    "Mengembangkan fitur frontend dan backend menggunakan <strong>Laravel</strong> dan <strong>MySQL</strong>.",
+                                    "Mendesain struktur database relasional dan dokumentasi project.",
+                                    "Membuat wireframe UI/UX dan clickable prototype menggunakan <strong>Figma</strong>.",
+                                    "Berkolaborasi dengan tim untuk menganalisis kebutuhan bisnis dan memberikan solusi teknis."
+                                ]
+                            },
+                            "province": "Bandung",
+                            "country": "Indonesia",
+                            "institution": "Bee Technology (BeeT)",
+                            "tags": ["Laravel","MySQL","Frontend Development","Backend Development","UI/UX Design","Figma","Wireframing","Prototyping","System Analysis"]
+                        },
+                        "en": {
+                            "title": "Full-Stack Developer Intern",
+                            "description": "Analyzed business requirements, designed relational databases, created UI/UX wireframes and interactive prototypes using <strong>Figma</strong>, and implemented frontend and backend solutions for web-based business applications.",
+                            "list": {
+                                "title": "Key Responsibilities:",
+                                "items": [
+                                    "Developed frontend and backend application features using <strong>Laravel</strong> and <strong>MySQL</strong>.",
+                                    "Designed relational database structures and project documentation.",
+                                    "Created UI/UX wireframes and clickable prototypes using <strong>Figma</strong>.",
+                                    "Collaborated with teams to analyze business requirements and deliver technical solutions."
+                                ]
+                            },
+                            "province": "Bandung",
+                            "country": "Indonesia",
+                            "institution": "Bee Technology (BeeT)",
+                            "tags": ["Laravel","MySQL","Frontend Development","Backend Development","UI/UX Design","Figma","Wireframing","Prototyping","System Analysis"]
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "dateStart": {"year": 2021, "month": 10},
+                    "dateEnd": {"year": 2024, "month": 4},
+                    "img": "images/places/logo-beesolution.jpg",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "id": {
+                            "title": "Full-Stack Developer",
+                            "description": "Mengembangkan dan memelihara aplikasi web dan mobile end-to-end yang mencakup sistem frontend dan backend, integrasi API, manajemen database, serta deployment workflow untuk berbagai solusi enterprise dan client.",
+                            "list": {
+                                "title": "Tanggung Jawab Utama:",
+                                "items": [
+                                    "Membangun aplikasi enterprise menggunakan <strong>Vue.js</strong>, <strong>React.js</strong>, <strong>Laravel</strong>, dan <strong>FastAPI</strong>.",
+                                    "Melakukan integrasi API, database, dan third-party enterprise services.",
+                                    "Mengoptimalkan performa aplikasi dan menjaga scalability sistem.",
+                                    "Mengerjakan platform webinar, visitor management system, dan aplikasi POS berbasis Android."
+                                ]
+                            },
+                            "province": "Bandung",
+                            "country": "Indonesia",
+                            "institution": "Bee Solution Partners",
+                            "tags": ["Vue.js","React.js","Laravel","FastAPI","Android","SQL Server","Microservices","Micro-frontend","CI/CD"]
+                        },
+                        "en": {
+                            "title": "Full-Stack Developer",
+                            "description": "Developed and maintained end-to-end web and mobile applications, covering frontend and backend systems, API integrations, database management, and deployment workflows for enterprise and client-based solutions.",
+                            "list": {
+                                "title": "Key Responsibilities:",
+                                "items": [
+                                    "Built enterprise applications using <strong>Vue.js</strong>, <strong>React.js</strong>, <strong>Laravel</strong>, and <strong>FastAPI</strong>.",
+                                    "Integrated APIs, databases, and third-party enterprise services.",
+                                    "Optimized application performance and maintained scalable architectures.",
+                                    "Worked on webinar platforms, visitor management systems, and Android-based POS applications."
+                                ]
+                            },
+                            "province": "Bandung",
+                            "country": "Indonesia",
+                            "institution": "Bee Solution Partners",
+                            "tags": ["Vue.js","React.js","Laravel","FastAPI","Android","SQL Server","Microservices","Micro-frontend","CI/CD"]
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "dateStart": {"year": 2024, "month": 5},
+                    "dateEnd": {"year": 2025, "month": 0},
+                    "img": "images/places/logo-prasma-dayareka.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "id": {
+                            "title": "Full-Stack Developer",
+                            "description": "Bertanggung jawab dalam membangun dan memelihara aplikasi enterprise untuk sistem manufacturing di <strong>TMMIN (Toyota Motor Manufacturing Indonesia)</strong>. Terlibat dalam pengembangan frontend dan backend, integrasi API, pengolahan data, optimasi sistem, serta deployment ke production environment menggunakan arsitektur microservices dan workflow CI/CD.",
+                            "list": {
+                                "title": "Tanggung Jawab Utama:",
+                                "items": [
+                                    "Mengembangkan aplikasi enterprise berbasis web dan desktop menggunakan <strong>Vue.js</strong>, <strong>Express.js</strong>.",
+                                    "Membangun dan memelihara REST API dan ERP manufacturing system.",
+                                    "Mengelola deployment workflow dan infrastruktur menggunakan <strong>Docker</strong>, <strong>Kubernetes</strong>.",
+                                    "Melakukan integrasi antar sistem enterprise, optimasi performa aplikasi, serta memastikan reliability, scalability, dan maintainability sistem production."
+                                ]
+                            },
+                            "province": "Jakarta Selatan",
+                            "country": "Indonesia",
+                            "institution": "PT. Prasma Daya Reka",
+                            "tags": ["Vue.js","Express.js","SQL Server","Docker","Kubernetes","Microservices","Micro-frontend","CI/CD"]
+                        },
+                        "en": {
+                            "title": "Full-Stack Developer",
+                            "description": "Responsible for building and maintaining enterprise applications for manufacturing systems at <strong>TMMIN (Toyota Motor Manufacturing Indonesia)</strong>. Involved in frontend and backend development, API integration, data processing, system optimization, and production deployments using microservices architecture and CI/CD workflows.",
+                            "list": {
+                                "title": "Key Responsibilities:",
+                                "items": [
+                                    "Developed enterprise web and desktop applications using <strong>Vue.js</strong>, <strong>Express.js</strong>.",
+                                    "Built and maintained REST APIs and ERP manufacturing systems.",
+                                    "Managed deployment workflows and infrastructure using <strong>Docker</strong>, <strong>Kubernetes</strong>.",
+                                    "Integrated enterprise systems, optimized application performance, and ensured production system reliability, scalability, and maintainability."
+                                ]
+                            },
+                            "province": "South Jakarta",
+                            "country": "Indonesia",
+                            "institution": "PT. Prasma Daya Reka",
+                            "tags": ["Vue.js","Express.js","SQL Server","Docker","Kubernetes","Microservices","Micro-frontend","CI/CD"]
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "dateStart": {"year": 2025, "month": 1},
+                    "dateEnd": {"year": 2026, "month": 4},
+                    "img": "images/places/logo-iglo.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "id": {
+                            "title": "Full-Stack Developer",
+                            "description": "Bertanggung jawab dalam membangun dan memelihara aplikasi enterprise untuk sistem manufacturing, logistics tracking, dan data warehouse di <strong>TMMIN (Toyota Motor Manufacturing Indonesia)</strong>. Terlibat dalam pengembangan frontend dan backend, integrasi API, pengolahan data, optimasi sistem, serta deployment ke production environment menggunakan arsitektur microservices dan workflow CI/CD.",
+                            "list": {
+                                "title": "Tanggung Jawab Utama:",
+                                "items": [
+                                    "Mengembangkan aplikasi enterprise berbasis web dan desktop menggunakan <strong>React.js</strong>, <strong>Express.js</strong>, <strong>ASP.NET</strong>, dan <strong>C# WinForms</strong>.",
+                                    "Membangun dan memelihara REST API, GPS tracking system, ERP manufacturing system, dan data warehouse platform berbasis Vehicle ID (VIN).",
+                                    "Mengelola deployment workflow dan infrastruktur menggunakan <strong>Docker</strong>, <strong>Kubernetes</strong>, <strong>Apache Kafka</strong>, <strong>Apache NiFi</strong>, dan <strong>Apache Airflow</strong>.",
+                                    "Melakukan integrasi antar sistem enterprise, optimasi performa aplikasi, serta memastikan reliability, scalability, dan maintainability sistem production."
+                                ]
+                            },
+                            "province": "Jakarta Barat",
+                            "country": "Indonesia",
+                            "institution": "Indocyber Global Teknologi",
+                            "tags": ["React.js","Express.js","SQL Server","PostgreSQL","ASP.NET","C#","WinForms","Docker","Kubernetes","Apache Kafka","Apache NiFi","Microservices","Micro-frontend","CI/CD"]
+                        },
+                        "en": {
+                            "title": "Full-Stack Developer",
+                            "description": "Responsible for building and maintaining enterprise applications for manufacturing systems, logistics tracking, and data warehouse platforms at <strong>TMMIN (Toyota Motor Manufacturing Indonesia)</strong>. Involved in frontend and backend development, API integration, data processing, system optimization, and production deployments using microservices architecture and CI/CD workflows.",
+                            "list": {
+                                "title": "Key Responsibilities:",
+                                "items": [
+                                    "Developed enterprise web and desktop applications using <strong>React.js</strong>, <strong>Express.js</strong>, <strong>ASP.NET</strong>, and <strong>C# WinForms</strong>.",
+                                    "Built and maintained REST APIs, GPS tracking systems, ERP manufacturing systems, and Vehicle ID (VIN)-based data warehouse platforms.",
+                                    "Managed deployment workflows and infrastructure using <strong>Docker</strong>, <strong>Kubernetes</strong>, <strong>Apache Kafka</strong>, <strong>Apache NiFi</strong>, and <strong>Apache Airflow</strong>.",
+                                    "Integrated enterprise systems, optimized application performance, and ensured production system reliability, scalability, and maintainability."
+                                ]
+                            },
+                            "province": "West Jakarta",
+                            "country": "Indonesia",
+                            "institution": "Indocyber Global Teknologi",
+                            "tags": ["React.js","Express.js","SQL Server","PostgreSQL","ASP.NET","C#","WinForms","Docker","Kubernetes","Apache Kafka","Apache NiFi","Microservices","Micro-frontend","CI/CD"]
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleProfile",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "contact_list_ids": ["address"],
+                "contact_circles_ids": ["github","gitlab", "linkedin", "download_resume"]
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "locales": {
+                        "id": {
+                            "description": "Full-Stack Developer berpengalaman dalam mengembangkan dan merancang aplikasi web scalable, sistem ERP, dan solusi Android. Mahir dalam pengembangan frontend dan backend, debugging, dan troubleshooting untuk memastikan performa optimal. Pemain tim yang proaktif dengan pemikiran pemecah masalah, berkontribusi pada inovasi dan efisiensi dalam pengembangan perangkat lunak."
+                        },
+                        "en": {
+                            "description": "Experienced Full-Stack Developer with expertise in developing and designing scalable web applications, ERP systems, and Android solutions. Proficient in both frontend and backend development, debugging, and troubleshooting, ensuring optimal performance. A proactive team player with a problem-solving mindset, contributing to innovation and efficiency in software development."
+                        }
+                    }
+                },
+
+                {
+                    "id": 2,
+                    "locales": {
+                        "id": {
+                            "description": "Cepat beradaptasi dengan lingkungan dan teknologi baru. Pemain tim yang kuat dengan keterampilan kolaborasi dan pemecahan masalah yang baik. Antusias dengan arsitektur perangkat lunak, clean code, dan best practices. Gemar dalam pembelajaran berkelanjutan dan meningkatkan kompetensi teknis."
+                        },
+                        "en": {
+                            "description": "Quickly adapts to new environments and technologies. Strong team player with excellent collaboration and problem-solving skills. Enthusiastic about software architecture, clean code, and best practices. Passionate about continuous learning and improving technical competencies."
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

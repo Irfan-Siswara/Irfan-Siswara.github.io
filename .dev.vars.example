@@ -1,0 +1,8 @@
+# Local secrets for `npx wrangler dev` (copy to .dev.vars and never commit .dev.vars)
+NVIDIA_API_KEY=
+NVIDIA_MODEL=meta/llama-3.1-8b-instruct
+
+# Optional Telegram logging overrides for local wrangler dev
+TELEGRAM_ENABLED=false
+TELEGRAM_BOT_TOKEN=
+TELEGRAM_CHAT_ID=

@@ -1,0 +1,172 @@
+{
+    "sections": [
+        {
+            "id": "about",
+            "categoryId": "home",
+            "jsonPath": "/sections/cover.json",
+            "faIcon": "fa-solid fa-address-card",
+            "type": "centered",
+            "locales": {
+                "id": {
+                "title": "Selamat datang di *resume saya!*",
+                "title_short": "Selamat Datang!",
+                "description": null,
+                "nav_label": "Tentang"
+                },
+                "en": {
+                    "title": "Welcome to *my resume!*",
+                    "title_short": "Welcome!",
+                    "description": null,
+                    "nav_label": "About"
+                }
+            }
+        },
+        {
+            "id": "education",
+            "categoryId": "background",
+            "jsonPath": "/sections/education.json",
+            "faIcon": "fa-solid fa-graduation-cap",
+            "type": "column",
+            "locales": {
+                "id": {
+                    "title": "Latar Belakang *Pendidikan*",
+                    "title_short": null,
+                    "description": "Sekilas tentang perjalanan akademik dan pencapaian saya.",
+                    "nav_label": "Pendidikan"
+                },
+                "en": {
+                    "title": "*Education* Background",
+                    "title_short": null,
+                    "description": "A glimpse into my academic trajectory and accomplishments.",
+                    "nav_label": "Education"
+                }
+            }
+        },
+        {
+            "id": "skills",
+            "categoryId": "showcase",
+            "jsonPath": "/sections/skills.json",
+            "faIcon": "fa-solid fa-tools",
+            "type": "column",
+            "locales": {
+                "id": {
+                    "title": "Kumpulan *Skill*",
+                    "title_short": null,
+                    "description": "Menjelajahi berbagai skill yang telah saya pelajari dan kembangkan:",
+                    "nav_label": "Skill"
+                },
+                "en": {
+                    "title": "*Skill* Set",
+                    "title_short": null,
+                    "description": "Exploring the diverse range of skills I've acquired and developed:",
+                    "nav_label": "Skills"
+                }
+            }
+        },
+        {
+            "id": "experience",
+            "categoryId": "background",
+            "jsonPath": "/sections/experience.json",
+            "faIcon": "fa-solid fa-briefcase",
+            "type": "column",
+            "locales": {
+                "id": {
+                    "title": "Pengalaman *Profesional*",
+                    "title_short": null,
+                    "description": "Perjalanan pengalaman kerja dan karier saya.",
+                    "nav_label": "Pengalaman"
+                },
+                "en": {
+                    "title": "*Professional* Experience",
+                    "title_short": null,
+                    "description": "A look into my work experience and career journey.",
+                    "nav_label": "Experience"
+                }
+            }
+        },
+        {
+            "id": "portfolio",
+            "categoryId": "showcase",
+            "jsonPath": "/sections/portfolio.json",
+            "faIcon": "fa-solid fa-folder-open",
+            "type": "column",
+            "locales": {
+                "id": {
+                    "title": "*Portfolio* Saya",
+                    "title_short": null,
+                    "description": "Lihat beberapa project dan karya terbaru saya.",
+                    "nav_label": "Portfolio"
+                },
+                "en": {
+                    "title": "My *Portfolio*",
+                    "title_short": null,
+                    "description": "Explore a selection of my recent projects and creative works.",
+                    "nav_label": "Portfolio"
+                }
+            }
+        },
+        {
+            "id": "achievements",
+            "categoryId": "showcase",
+            "jsonPath": "/sections/achievements.json",
+            "faIcon": "fa-solid fa-award",
+            "type": "row",
+            "locales": {
+                "id": {
+                    "title": "*Pencapaian* Karier",
+                    "title_short": null,
+                    "description": "Perjalanan karier saya sebagai Full-Stack Developer dipenuhi dengan proses belajar berkelanjutan, pengembangan skill, serta pengalaman mengerjakan berbagai project enterprise, cloud, DevOps, dan AI hingga memperoleh beberapa sertifikasi profesional.",
+                    "nav_label": "Pencapaian"
+                },
+                "en": {
+                    "title": "Career *Achievements*",
+                    "title_short": null,
+                    "description": "My journey as a Full-Stack Developer has been driven by continuous learning, skill development, and hands-on experience across enterprise systems, cloud computing, DevOps, and AI technologies, resulting in multiple professional certifications and achievements.",
+                    "nav_label": "Achievements"
+                }
+            }
+        },
+        {
+            "id": "hobbies",
+            "categoryId": "more",
+            "jsonPath": "/sections/hobbies.json",
+            "faIcon": "fa-solid fa-heart",
+            "type": "column",
+            "locales": {
+                "id": {
+                    "title": "*Hobi* & Minat",
+                    "title_short": null,
+                    "description": "Di luar pekerjaan, saya senang mengeksplorasi teknologi baru, membangun side project, mempelajari AI dan cloud computing, serta menghabiskan waktu untuk gaming dan hiburan.",
+                    "nav_label": "Hobi"
+                },
+                "en": {
+                    "title": "*Hobbies* & Interests",
+                    "title_short": null,
+                    "description": "Outside of work, I enjoy exploring new technologies, building side projects, learning about AI and cloud computing, and spending time on gaming and entertainment.",
+                    "nav_label": "Hobbies"
+                }
+            }
+        },
+        {
+            "id": "contact",
+            "categoryId": "more",
+            "jsonPath": "/sections/contact.json",
+            "faIcon": "fa-solid fa-pen-to-square",
+            "type": "column",
+            "locales": {
+                "id": {
+                    "title": "*Hubungi* Saya",
+                    "title_short": null,
+                    "description": "Jangan ragu untuk menghubungi saya kapan pun diperlukan!",
+                    "nav_label": "Kontak"
+                },
+                "en": {
+                    "title": "*Contact* Me",
+                    "title_short": null,
+                    "description": "Please don't hesitate to get in touch with me whenever you feel the need!",
+                    "nav_label": "Contact"
+                }
+            }
+        }
+    ]
+}

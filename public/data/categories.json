@@ -1,0 +1,36 @@
+{
+    "categories": [
+        {
+            "id": "home",
+            "faIcon": "fa-regular fa-user",
+            "locales": {
+                "id": {"nav_label": "Beranda"},
+                "en": {"nav_label": "Home"}
+            }
+        },
+        {
+            "id": "background",
+            "faIcon": "fa-regular fa-clock",
+            "locales": {
+                "id": {"nav_label": "Latar Belakang"},
+                "en": {"nav_label": "Background"}
+            }
+        },
+        {
+            "id": "showcase",
+            "faIcon": "fa-regular fa-folder-open",
+            "locales": {
+                "id": {"nav_label": "Portofolio"},
+                "en": {"nav_label": "Showcase"}
+            }
+        },
+        {
+            "id": "more",
+            "faIcon": "fa-regular fa-object-ungroup",
+            "locales": {
+                "id": {"nav_label": "Lainnya"},
+                "en": {"nav_label": "More"}
+            }
+        }
+    ]
+}
