@@ -1,0 +1,63 @@
+{
+    "name": "Irfan Siswara",
+    "profilePictureUrl": "images/pictures/avatar.jpg",
+    "locales": {
+        "id": {
+            "credits": "Terakhir diperbarui <strong>17 Desember 2026</strong>",
+            "role": "Pengembang Fullstack"
+        },
+        "en": {
+            "credits": "Last updated <strong>17 December 2026</strong>",
+            "role": "Fullstack Developer"
+        }
+    },
+    "contactOptions": [
+        {
+            "id": "address",
+            "faIcon": "fa-regular fa-map",
+            "href": null,
+            "locales": {
+                "id": {
+                    "value": "Karawang, West Java, Indonesia",
+                    "valueShort": "Karawang, Jawa Barat"
+                },
+                "en": {
+                    "value": "Karawang, West Java, Indonesia",
+                    "valueShort": "Karawang, West Java"
+                }
+            }
+        },
+        {
+            "id": "gitlab",
+            "value": "@irfanswr",
+            "valueShort": "@irfanswr",
+            "faIcon": "fa-brands fa-gitlab",
+            "href": "https://gitlab.com/irfanswr",
+            "copy": false
+        },
+        {
+            "id": "github",
+            "value": "@irfanswr",
+            "valueShort": "@irfanswr",
+            "faIcon": "fa-brands fa-github",
+            "href": "https://github.com/irfanswr",
+            "copy": false
+        },
+        {
+            "id": "linkedin",
+            "value": "@irfan-siswara",
+            "valueShort": "@irfan-siswara",
+            "faIcon": "fa-brands fa-linkedin",
+            "href": "https://linkedin.com/in/irfan-siswara",
+            "copy": false
+        },
+        {
+            "id": "download_resume",
+            "value": "",
+            "valueShort": "",
+            "faIcon": "fa-solid fa-file-pdf",
+            "href": "/pdf/Resume_Irfan_Siswara_AI.pdf",
+            "copy": false
+        }
+    ]
+}

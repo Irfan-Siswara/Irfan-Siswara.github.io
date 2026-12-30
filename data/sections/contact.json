@@ -1,0 +1,48 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleContactForm",
+            "locales": {
+                "id": {
+                    "contact_thank_you": "*Terima kasih* sudah menghubungi!",
+                    "contact_thank_you_description": "Pesan kamu sudah diterima, dan saya akan segera menghubungi kembali. Terima kasih atas waktunya, saya senang bisa terhubung dengan kamu!",
+                    "contact_thank_you_reply": "Balasan akan dikirim ke alamat email *{email}*."
+                },
+                "en": {
+                    "contact_thank_you": "*Thanks* for the contact!",
+                    "contact_thank_you_description": "Your message has been received, and I'll be reaching out to you soon. I appreciate your time and look forward to connecting with you!",
+                    "contact_thank_you_reply": "The reply will be sent to your email address *{email}*."
+                }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "contact_js_public_key": "vd_BEoBw9iPHAAmai",
+                "contact_js_service_id": "service_fzt27ni",
+                "contact_js_template_id": "template_fvbv74m"
+            },
+            "items": null
+        },
+        {
+            "id": 2,
+            "component": "ArticleContactOptions",
+            "locales": {
+                "id": {
+                    "title": "Atau...",
+                    "description": "Kalau mau, kamu juga bisa menghubungi saya melalui beberapa opsi berikut:"
+                },
+                "en": {
+                    "title": "Or...",
+                    "description": "If you prefer, you can reach out to me through the following options:"
+                }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "contact_ids": ["github","gitlab","linkedin"]
+            },
+            "items": null
+        }
+    ]
+}
