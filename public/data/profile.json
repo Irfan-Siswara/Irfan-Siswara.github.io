@@ -3,11 +3,11 @@
     "profilePictureUrl": "images/pictures/avatar.jpg",
     "locales": {
         "id": {
-            "credits": "Terakhir diperbarui <strong>17 Desember 2026</strong>",
+            "credits": "Terakhir diperbarui <strong>30 Desember 2026</strong>",
             "role": "Pengembang Fullstack"
         },
         "en": {
-            "credits": "Last updated <strong>17 December 2026</strong>",
+            "credits": "Last updated <strong>30 December 2026</strong>",
             "role": "Fullstack Developer"
         }
     },
