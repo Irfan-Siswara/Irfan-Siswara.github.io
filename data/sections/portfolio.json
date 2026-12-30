@@ -7,16 +7,18 @@
                 "id": {
                     "title": null,
                     "category_all": "Semua",
-                    "category_productivity": "Aplikasi Web",
-                    "category_social": "Aplikasi Desktop",
-                    "category_utilities": "Aplikasi Mobile"
+                    "category_website": "Aplikasi Web",
+                    "category_desktop": "Aplikasi Desktop",
+                    "category_mobile": "Aplikasi Mobile",
+                    "category_personal": "Proyek Pribadi"
                 },
                 "en": {
                     "title": null,
                     "category_all": "All",
-                    "category_productivity": "Web Apps",
-                    "category_social": "Desktop App",
-                    "category_utilities": "Mobile Apps"
+                    "category_website": "Web Apps",
+                    "category_desktop": "Desktop App",
+                    "category_mobile": "Mobile Apps",
+                    "category_personal": "Personal Projects"
                 }
             },
             "settings": {
@@ -29,7 +31,7 @@
                     "img": "images/portfolio/project-logo-1.png",
                     "fallbackFaIcon": "",
                     "fallbackFaIconColor": null,
-                    "category": "productivity",
+                    "category": "desktop",
                     "locales": {
                         "id": {
                             "title": "Vehicle Traceability (LDCM Scanning Software)",
@@ -49,7 +51,7 @@
                     "img": "images/portfolio/project-logo-2.jpg",
                     "fallbackFaIcon": "",
                     "fallbackFaIconColor": null,
-                    "category": "productivity",
+                    "category": "website",
                     "locales": {
                         "id": {
                             "title": "Vehicle Data Warehouse (OVOID)",
@@ -85,7 +87,7 @@
                     "img": "images/portfolio/project-logo-3.png",
                     "fallbackFaIcon": "",
                     "fallbackFaIconColor": null,
-                    "category": "utilities",
+                    "category": "website",
                     "locales": {
                         "id": {
                             "title": "Electronic Delivery Check List (E-DCL)",
@@ -105,7 +107,7 @@
                     "img": "images/portfolio/project-logo-4.jpg",
                     "fallbackFaIcon": "",
                     "fallbackFaIconColor": null,
-                    "category": "productivity",
+                    "category": "website",
                     "locales": {
                         "id": {
                             "title": "ERP System for Manufacturing Engine Process",
@@ -141,7 +143,7 @@
                     "img": "images/portfolio/project-logo-5.png",
                     "fallbackFaIcon": "",
                     "fallbackFaIconColor": null,
-                    "category": "productivity",
+                    "category": "website",
                     "locales": {
                         "id": {
                             "title": "Visitor Management System",
@@ -161,7 +163,7 @@
                     "img": "images/portfolio/project-logo-6.jpg",
                     "fallbackFaIcon": "",
                     "fallbackFaIconColor": null,
-                    "category": "productivity",
+                    "category": "website",
                     "locales": {
                         "id": {
                             "title": "EPKD Connectivity",
@@ -197,7 +199,7 @@
                     "img": "images/portfolio/project-logo-7.png",
                     "fallbackFaIcon": "",
                     "fallbackFaIconColor": null,
-                    "category": "utilities",
+                    "category": "website",
                     "locales": {
                         "id": {
                             "title": "File Sharing Management System",
@@ -217,7 +219,7 @@
                     "img": "images/portfolio/project-logo-8.png",
                     "fallbackFaIcon": "",
                     "fallbackFaIconColor": null,
-                    "category": "utilities",
+                    "category": "mobile",
                     "locales": {
                         "id": {
                             "title": "Tour & Tourism Mitra Travelaja",
@@ -237,7 +239,7 @@
                     "img": "images/portfolio/project-logo-9.png",
                     "fallbackFaIcon": "",
                     "fallbackFaIconColor": null,
-                    "category": "productivity",
+                    "category": "website",
                     "locales": {
                         "id": {
                             "title": "Continuing Professional Development Webinar",
@@ -257,7 +259,7 @@
                     "img": null,
                     "fallbackFaIcon": "fa-solid fa-users",
                     "fallbackFaIconColor": "#4a7ba1",
-                    "category": "productivity",
+                    "category": "website",
                     "locales": {
                         "id": {
                             "title": "Pengembangan Aplikasi Pengelolaan Presensi dan Perizinan Asrama Mahasiswa Kampus Polban",
@@ -277,7 +279,7 @@
                     "img": null,
                     "fallbackFaIcon": "fa-solid fa-shopping-cart",
                     "fallbackFaIconColor": "#1c875b",
-                    "category": "productivity",
+                    "category": "website",
                     "locales": {
                         "id": {
                             "title": "Depot Online Kurban",
@@ -297,7 +299,7 @@
                     "img": null,
                     "fallbackFaIcon": "fa-solid fa-gamepad",
                     "fallbackFaIconColor": "#c5cc8f",
-                    "category": "utilities",
+                    "category": "mobile",
                     "locales": {
                         "id": {
                             "title": "Android Mobile Game",
