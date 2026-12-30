@@ -4,7 +4,7 @@
 
 **Company:** Indocyber Global Teknologi  
 **Location:** West Jakarta, Indonesia  
-**Period:** January 2025 – April 2026  
+**Period:** February 2025 – May 2027  
 **Client:** TMMIN (Toyota Motor Manufacturing Indonesia)
 
 **Description:** I am responsible for building and maintaining enterprise applications for manufacturing systems, logistics tracking, and data warehouse platforms at TMMIN. I am involved in frontend and backend development, API integration, data processing, system optimization, and production deployments using microservices architecture and CI/CD workflows.
@@ -23,7 +23,7 @@
 
 **Company:** PT. Prasma Daya Reka  
 **Location:** South Jakarta, Indonesia  
-**Period:** May 2024 – 2025  
+**Period:** June 2024 – January 2025  
 **Client:** TMMIN (Toyota Motor Manufacturing Indonesia)
 
 **Description:** I am responsible for building and maintaining enterprise applications for manufacturing systems at TMMIN. I am involved in frontend and backend development, API integration, data processing, system optimization, and production deployments using microservices architecture and CI/CD workflows.
@@ -42,7 +42,7 @@
 
 **Company:** Bee Solution Partners  
 **Location:** Bandung, Indonesia  
-**Period:** October 2021 – April 2024
+**Period:** November 2021 – May 2024
 
 **Description:** I developed and maintained end-to-end web and mobile applications, covering frontend and backend systems, API integrations, database management, and deployment workflows for enterprise and client-based solutions.
 
@@ -60,7 +60,7 @@
 
 **Company:** Bee Technology (BeeT)  
 **Location:** Bandung, Indonesia  
-**Period:** June 2020 – July 2020
+**Period:** July 2020 – August 2020
 
 **Description:** I analyzed business requirements, designed relational databases, created UI/UX wireframes and interactive prototypes using Figma, and implemented frontend and backend solutions for web-based business applications.
 
